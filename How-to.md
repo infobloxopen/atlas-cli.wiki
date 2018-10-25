@@ -280,6 +280,8 @@ You can run `atlas init-app --help` to see these flags and their descriptions on
         ```
         ```
             // Inside service add: 
+
+            option (gorm.server).autogen = true;
             
             // Use this method to create a contact information.
             rpc Create (CreateContactRequest) returns (CreateContactResponse) {
