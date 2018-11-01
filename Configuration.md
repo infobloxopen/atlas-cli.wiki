@@ -40,7 +40,7 @@ go run cmd/server/*.go --config.source "some/path/" --config.file "config_file.y
 
 <a name="adding"></a>
 ### Manually adding Viper 
-1. Copy  [config.go](./atlas/config.gotmpl) and add it to your project under cmd/server/config.go
+1. Copy  [config.go](https://github.com/infobloxopen/atlas-cli/blob/master/atlas/config.gotmpl) and add it to your project under cmd/server/config.go
 2. Update config.go by setting all your default values 
 3. Add the following snippet of code inside your main.go that will allow you to initilize all the viper configuration. 
 ```go
