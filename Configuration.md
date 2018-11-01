@@ -42,7 +42,14 @@ go run cmd/server/*.go --config.source "some/path/" --config.file "config_file.y
 ### Manually adding Viper 
 1. Copy  [config.go](https://github.com/infobloxopen/atlas-cli/blob/master/atlas/config.gotmpl) and add it to your project under cmd/server/config.go
 2. Update config.go by setting all your default values 
-3. Add the following snippet of code inside your main.go that will allow you to initilize all the viper configuration. 
+3. Import following packages inside main.go: 
+```go 
+import (
+	"github.com/spf13/pflag"
+	"github.com/spf13/viper"
+)
+```
+4. Add the following snippet of code inside your main.go to initialize all the viper configuration. 
 ```go
 func init() {
 	pflag.Parse()
@@ -63,7 +70,7 @@ func init() {
 	resource.SetPlural()
 }
 ```
-4. To get or set viper configuration inside your code use the following methods:
+5. To get or set viper configuration inside your code use the following methods:
 ```go
 // Retrieving a string
 viper.GetString("database.address")
