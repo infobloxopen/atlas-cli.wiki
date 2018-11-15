@@ -42,6 +42,10 @@ $ git clone https://github.com/infobloxopen/atlas-cli.git
 $ cd atlas-cli
 $ make
 ```
+The atlas-cli tool and generated apps also depend on the golang dep tool. On OSX it can be installed like this:
+```sh
+$ brew install dep
+```
 
 <a name="bootstrap"></a>
 
