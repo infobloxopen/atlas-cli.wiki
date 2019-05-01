@@ -115,7 +115,7 @@ You can run `atlas init-app --help` to see these flags and their descriptions on
 
 4. Running sample generated service
     - Each project gets created with a sample service called ```version```
-    - All services are created in ```pkg/pg/service.proto```
+    - All services are created in ```pkg/pb/service.proto```
     - To run the project make sure your in the project direcory and run: 
     ``` go run cmd/server/*.go ```
     - This will run your project in localhost:8080/v1/contacts-app (based on config.go)
